@@ -38,7 +38,7 @@ Repository **[zzgtylor/pascal-aidc-thermal-twin](https://github.com/zzgtylor/pas
 
 A 1.92 MW liquid-cooled AI compute hall digital twin (16 GB200 NVL72 120 kW racks, 4 600 kW liquid-to-liquid CDUs, 49 Pascal MCP scene nodes) combining a 2D/3D finite-difference thermal plume solver, real-time 8-directional A* thermal-hazard avoidance and camera-standoff pathfinding for an autonomous inspection rover, and a Python FastAPI WebSocket plus MQTT telemetry backend.
 
-* Live 3D Thermal and A* Rover Twin [https://zzgtylor.github.io/pascal-aidc-thermal-twin/](https://zzgtylor.github.io/pascal-aidc-thermal-twin/) | [English View (?lang=en)](https://zzgtylor.github.io/pascal-aidc-thermal-twin/?lang=en)
+* Live 3D Thermal and A* Rover Twin [https://zzgtylor.github.io/pascal-aidc-thermal-twin/](https://zzgtylor.github.io/pascal-aidc-thermal-twin/) | [English View (?lang=en)](https://zzgtylor.github.io/pascal-aidc-thermal-twin/?lang=en) | [Pascal Max Native 3D Cloud Viewer](https://editor.pascal.app/s/pvg_RLjhmkIjjR93F6S1YhMv7F-sj4_h_91oe5yBd5USWKI)
 
 [![1.92MW GB200 AIDC 3D Thermal Plume and Autonomous Rover](https://raw.githubusercontent.com/zzgtylor/pascal-aidc-thermal-twin/main/public/renders/aidc-hotspot.jpg)](https://zzgtylor.github.io/pascal-aidc-thermal-twin/)
 
@@ -50,7 +50,7 @@ Repository **[zzgtylor/pascal-expo-booth-bom](https://github.com/zzgtylor/pascal
 
 Turnkey B2B exhibition stand configurator across 4 Pascal MCP booth templates (`3x3` to `9x12` = 108 m²) for Intersolar Europe Munich, Hannover Messe, and CES Las Vegas. Dynamically derives `300x300mm` 6082-T6 box-truss linear meters, `500x500mm` P2.5 LED cabinet matrices, kW mains drops (`16A/32A/63A CEE`), freight volume, an offline ISO/IEC 18004 V1 to V20 scannable vector SVG QR code, and a print-ready A4 executive PDF proposal.
 
-* Live 3D Booth Studio and BOM Calculator [https://zzgtylor.github.io/pascal-expo-booth-bom/](https://zzgtylor.github.io/pascal-expo-booth-bom/) | [English Overseas Quoter (?lang=en)](https://zzgtylor.github.io/pascal-expo-booth-bom/?lang=en)
+* Live 3D Booth Studio and BOM Calculator [https://zzgtylor.github.io/pascal-expo-booth-bom/](https://zzgtylor.github.io/pascal-expo-booth-bom/) | [English Overseas Quoter (?lang=en)](https://zzgtylor.github.io/pascal-expo-booth-bom/?lang=en) | [Pascal Max Native 3D Cloud Viewer](https://editor.pascal.app/s/pvg_Qk5WAiGFgoNPri128ntZ0dyPahV55X_27ZY4TQQffWs)
 
 [![Intersolar Munich 6x9 Island Booth Render](https://raw.githubusercontent.com/zzgtylor/pascal-expo-booth-bom/main/public/renders/booth-6x9-intersolar.jpg)](https://zzgtylor.github.io/pascal-expo-booth-bom/?lang=en)
 
@@ -77,7 +77,7 @@ Repository **[zzgtylor/pascal-iconic-spaces](https://github.com/zzgtylor/pascal-
 
 A 10-episode interactive WebGL recreation series covering architectural landmarks and cinema interiors. Episode 01 reconstructs Frank Lloyd Wright's 1935 Fallingwater across 4 levels in 74 `@pascal-app/cli` MCP tool calls (126 scene nodes), paired with 4 camera-aligned seasonal AI renders and a 24-second 1080p walkthrough short film assembled via ChatCut Desktop MCP.
 
-* Interactive 3D Viewer (EP.01 Fallingwater) [https://zzgtylor.github.io/pascal-iconic-spaces/](https://zzgtylor.github.io/pascal-iconic-spaces/) | [English Guided Tour](https://zzgtylor.github.io/pascal-iconic-spaces/?lang=en&tour=1) | [24s 1080p Walkthrough MP4](https://zzgtylor.github.io/pascal-iconic-spaces/episodes/ep01-fallingwater/fallingwater-ep01-walkthrough-24s.mp4)
+* Interactive 3D Viewer (EP.01 Fallingwater) [https://zzgtylor.github.io/pascal-iconic-spaces/](https://zzgtylor.github.io/pascal-iconic-spaces/) | [English Guided Tour](https://zzgtylor.github.io/pascal-iconic-spaces/?lang=en&tour=1) | [Pascal Max Native 3D Cloud Viewer](https://editor.pascal.app/s/pvg_uLP_CnL3DrpO6g0zmoyyW26WDEthLGSR2Pym97z2o_g) | [24s 1080p Walkthrough MP4](https://zzgtylor.github.io/pascal-iconic-spaces/episodes/ep01-fallingwater/fallingwater-ep01-walkthrough-24s.mp4)
 
 [![EP.01 Fallingwater Autumn Golden Hour](https://raw.githubusercontent.com/zzgtylor/pascal-iconic-spaces/main/public/episodes/ep01-fallingwater/renders/autumn-waterfall.jpg)](https://zzgtylor.github.io/pascal-iconic-spaces/)
 
@@ -89,6 +89,6 @@ Repository **[zzgtylor/pascal-bess-digital-twin](https://github.com/zzgtylor/pas
 
 An open-source 50 MW, 100.00 MWh utility-scale liquid-cooled LFP battery energy storage substation built in 39 deterministic MCP tool calls via `@pascal-app/cli`, paired with Pascal AI Studio multi-climate renders (`2720x1530`) and a real-time React Three Fiber IEC 61850 fault and safety SOP simulator.
 
-* Track A IEC 61850 Fault Replay [Live Demo (?track=a)](https://zzgtylor.github.io/pascal-bess-digital-twin/?track=a) | Track B EN Presales Showroom [Live Demo (?track=b&lang=en)](https://zzgtylor.github.io/pascal-bess-digital-twin/?track=b&lang=en) | Track C 30s Pipeline [Live Demo (?track=c&autoplay=1)](https://zzgtylor.github.io/pascal-bess-digital-twin/?track=c&autoplay=1)
+* Track A IEC 61850 Fault Replay [Live Demo (?track=a)](https://zzgtylor.github.io/pascal-bess-digital-twin/?track=a) | Track B EN Presales Showroom [Live Demo (?track=b&lang=en)](https://zzgtylor.github.io/pascal-bess-digital-twin/?track=b&lang=en) | Track C 30s Pipeline [Live Demo (?track=c&autoplay=1)](https://zzgtylor.github.io/pascal-bess-digital-twin/?track=c&autoplay=1) | [Pascal Max Cloud Project](https://editor.pascal.app/editor/project_oQ9kVWbaKbanLXNS)
 
 [![IEC 61850 Millisecond Replay and Safety Holdout Twin](https://raw.githubusercontent.com/zzgtylor/pascal-bess-digital-twin/main/deliverables/track-a-replay-and-holdout.png)](https://zzgtylor.github.io/pascal-bess-digital-twin/?track=a)
